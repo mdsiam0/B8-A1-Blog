@@ -1,3 +1,5 @@
+# Understanding `any`, `unknown`, and `never` in TypeScript’s Type Hierarchy
+
 ## Introduction
 TypeScript organizes types into a strict hierarchy to ensure runtime safety. At the extremes of this hierarchy sit `any`, `unknown`, and `never` three special types that control how flexible or restrictive your code is.
 
