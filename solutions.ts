@@ -22,3 +22,23 @@ function formatCoordinate(coord: readonly [number, number, string]): string {
   const [latitude, longitude, locationName] = coord;
   return `Location: ${locationName} (${latitude}, ${longitude})`;
 }
+
+// Problem 04
+function concatenateArrays<T>(...arrays: T[] []): T[] {
+  const result: T[] = [];
+  for (const arr of arrays) {
+    result.push(...arr);
+  }
+  return result;
+}
+
+// Problem 05
+interface Course {
+  title: string;
+  students: number;
+  isPublished: boolean;
+}
+
+function getPopularCourses(courses: Course[], minStudents: number): Course[] {
+  return courses.filter((course) => course. isPublished && course.students >= minStudents);
+}
